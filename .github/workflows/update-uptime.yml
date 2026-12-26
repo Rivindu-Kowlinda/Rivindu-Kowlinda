@@ -1,7 +1,7 @@
 name: Update profile uptime
 on:
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    - cron: '7 0 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -29,16 +29,16 @@ jobs:
           delta = now-anniversary(months)
           h, s = divmod(delta.seconds, 3600)
           m, s = divmod(s, 60)
-          age = f'{years}y {rem}m {delta.days}d {h:02}:{m:02}:{s:02}'
-          path = Path('assets/neofetch-gravity.svg')
+          age = f'{years}y {rem}m {delta.days}d'
+          path = Path('assets/neofetch-squash.svg')
           svg = path.read_text()
-          svg, count = re.subn(r'>\d+y \d+m \d+d \d{2}:\d{2}:\d{2}</text>', '>'+age+'</text>', svg)
+          svg, count = re.subn(r'>\d+y \d+m \d+d</text>', '>'+age+'</text>', svg)
           assert count == 1
           path.write_text(svg)
       - name: Commit update
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/neofetch-gravity.svg
+          git add assets/neofetch-squash.svg
           git diff --cached --quiet || git commit -m 'Update profile uptime'
           git push
