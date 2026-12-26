@@ -1,75 +1,107 @@
 <div align="center">
 
-# Rivindu Kowlinda
+<img src="./assets/lab-banner.svg" width="100%" alt="Rivindu Kowlinda — Experimental Computing Lab"/>
 
-**Software Engineering · Artificial Intelligence · Experimental Computing**
-
-Building software at the intersection of intelligence, simulation and real-world systems.
-
-London, United Kingdom
-
-[![GitHub](https://img.shields.io/badge/GitHub-Rivindu--Kowlinda-181717?style=flat-square&logo=github)](https://github.com/Rivindu-Kowlinda)
+<sub>SOFTWARE ENGINEER / CURIOUS HUMAN / PROFESSIONAL WHAT-IF ENJOYER</sub>
 
 </div>
 
----
+```text
+$ whoami
 
-## About me
+     .----.
+    / .--. \       rivindu@lab
+   | |    | |      ------------------------------
+   | |    | |      OS       : human (mostly)
+   |  '--'  |      Base     : London, UK
+    \      /       Studies  : Software Engineering
+     '----'        Focus    : AI + experimental systems
+    /|    |\       Process  : idea -> prototype -> repeat
+   /_|____|_\      Status   : probably building something
+```
 
-Software Engineering undergraduate at the University of Westminster, interested in intelligent systems, computational experiments and engineering complex software.
+I like building things that make people ask **"wait, you can do that?"**
 
-My projects explore artificial intelligence, autonomous agents, aviation analytics, digital signal processing and human-centred applications. I enjoy turning unconventional ideas into working software.
+From digital organisms that evolve to software that mixes music, my projects tend to start with a strange question and end with a repository.
 
-## Selected projects
+## /lab — experiments in the wild
 
-| Project | Domain | Overview |
-| :--- | :--- | :--- |
-| **Bug Brain Chess** | NeuroAI | Exploring computational neuroscience through chess and biologically inspired intelligence. |
-| [**ECHO**](https://github.com/Rivindu-Kowlinda/echo-artificial-life) | Artificial life | An experimental environment for autonomous neural-network organisms and digital evolution. |
-| [**AeroGraph**](https://github.com/Rivindu-Kowlinda/flight-trajectory-analysis) | Aviation analytics | Flight trajectory analysis and aviation data exploration. |
-| **SoundShare** | Signal processing | Exploring acoustic data transmission and digital signal processing. |
-| [**DJ Deck**](https://github.com/Rivindu-Kowlinda/dj-deck) | Audio engineering | A browser-based DJ workstation concept with independent decks, mixing and audio effects. |
-| **Fantasy Football AI** | Multi-agent systems | An IBM industry-linked final-year project exploring autonomous agents and football simulation. |
-| **AXION** | Healthcare software | A medical history management system designed around accessible patient information. |
-| [**Movie Discovery**](https://github.com/Rivindu-Kowlinda/movie-discovery-ios) | Native iOS | A SwiftUI movie discovery application exploring TMDB integration and intelligent recommendations. |
-| [**Gym Workout Tracker**](https://github.com/Rivindu-Kowlinda/gym-workout-tracker) | Progressive web apps | An offline-first workout tracking application for structured training and progressive overload. |
+> Nine projects. Several rabbit holes. An unreasonable number of tabs.
 
-*Selected projects include ongoing experiments and coursework. Some source repositories are private or awaiting publication.*
+### 01 / Intelligence & artificial life
 
-## Technical toolkit
+**BUG BRAIN CHESS**  
+*What if a bug could play chess?*  
+An exploration of biologically inspired intelligence and computational neuroscience.
 
-**Languages**
+**[ECHO](https://github.com/Rivindu-Kowlinda/echo-artificial-life)**  
+*What if software could evolve?*  
+An artificial-life sandbox exploring neural-network organisms, survival and digital evolution.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-343434?style=flat-square&logo=openjdk&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+**FANTASY FOOTBALL AI**  
+*What if every manager were an autonomous agent?*  
+An IBM industry-linked final-year project exploring multi-agent football simulation.
 
-**Frameworks & platforms**
+### 02 / Signals, sound & skies
 
-![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**[AEROGRAPH](https://github.com/Rivindu-Kowlinda/flight-trajectory-analysis)**  
+*The sky is a dataset.*  
+Flight trajectory analysis and aviation data exploration.
 
-## Areas of interest
+**SOUNDSHARE**  
+*Sound isn't just sound. It's data.*  
+An experiment in acoustic data transmission and digital signal processing.
 
-- Artificial intelligence and autonomous multi-agent systems
-- Artificial life, neural computation and evolutionary simulation
-- Aviation intelligence and data analytics
-- Digital signal processing and audio systems
-- Concurrent software, mobile development and system architecture
+**[DJ DECK](https://github.com/Rivindu-Kowlinda/dj-deck)**  
+*Four decks. One browser. No expensive hardware required.*  
+A professional-inspired browser DJ workstation exploring real-time audio mixing.
 
-## Education
+### 03 / Software for actual humans
 
-**University of Westminster** — BEng (Hons) Software Engineering
+**AXION** — Medical history management and accessible patient information.
+
+**[MOVIE DISCOVERY](https://github.com/Rivindu-Kowlinda/movie-discovery-ios)** — Native SwiftUI movie exploration, TMDB and intelligent recommendations.
+
+**[GYM WORKOUT TRACKER](https://github.com/Rivindu-Kowlinda/gym-workout-tracker)** — Offline-first training logs, progressive overload and fewer forgotten sets.
+
+<sub>Some experiments are private, in development or awaiting source publication.</sub>
+
+## /toolbox
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,swift,dart,js,ts&theme=dark" alt="Programming languages"/>
+
+<img src="https://skillicons.dev/icons?i=flutter,spring,nextjs,docker,git,aws&theme=dark" alt="Frameworks and tools"/>
+
+</div>
+
+## /brain — currently occupied by
+
+```text
+          artificial life
+                |
+    aviation ---+--- neural computation
+                |
+          [ curiosity ]----- audio & DSP
+                |
+       autonomous agents
+                |
+          actual software
+```
+
+**University of Westminster** / BEng (Hons) Software Engineering
 
 ---
 
 <div align="center">
 
-[Explore my repositories](https://github.com/Rivindu-Kowlinda?tab=repositories)
+<code>while (curious) { build(); learn(); repeat(); }</code>
+
+<br/><br/>
+
+[Explore the lab →](https://github.com/Rivindu-Kowlinda?tab=repositories)
+
+<sub>END OF TRANSMISSION // EOF</sub>
 
 </div>
